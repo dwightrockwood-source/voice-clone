@@ -1,0 +1,49 @@
+# macOS
+.DS_Store
+._*
+
+# Audio files, voice samples, and generated clips (never commit these)
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+*.aac
+*.aiff
+*.opus
+samples/
+outputs/
+recordings/
+voices/*.txt
+ref_text.txt
+transcript*.txt
+transcript*.json
+
+# Model weights and caches
+*.safetensors
+*.npz
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.mlmodel
+models/
+.cache/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Build output
+build/
+*.app
+*.icns
+*.dmg
+*.zip
+
+# Secrets
+.env
+*.pem
+*.key
