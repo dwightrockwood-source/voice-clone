@@ -15,6 +15,7 @@ samples/
 outputs/
 recordings/
 voices/*.txt
+!voices/*.txt.example
 ref_text.txt
 transcript*.txt
 transcript*.json

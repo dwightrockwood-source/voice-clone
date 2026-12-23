@@ -79,6 +79,16 @@ The repo ships with **no voice recordings**. Add your own:
 
 Tip: convert any recording with `ffmpeg -i my-voice.m4a -ac 1 -ar 24000 voices/normal.wav`.
 
+#### Example script to read
+
+Not sure what to say? Read this aloud at a natural pace (about 10–15 seconds), then copy the same text into your transcript file (`voices/normal.txt`, or `ref_text.txt` for the command-line tool). The transcript must match the words in your recording exactly.
+
+```text
+I pour a fresh cup of coffee and watch the steam rise. Outside, the sky looks bright, with a cool breeze in the trees. Then I grab my jacket and take a quick walk around the block.
+```
+
+You can also find it in [`voices/example-script.txt.example`](voices/example-script.txt.example).
+
 ## 🚀 Usage
 
 ### The app
